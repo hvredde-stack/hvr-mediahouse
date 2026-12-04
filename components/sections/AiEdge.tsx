@@ -1,6 +1,3 @@
-"use client";
-
-import { motion, useReducedMotion } from "framer-motion";
 import {
   Sparkles,
   PhoneCall,
@@ -53,8 +50,6 @@ const chips = [
 ];
 
 export function AiEdge() {
-  const reduce = useReducedMotion();
-
   return (
     <section id="ai" className="section-pad bg-tint-sky/50">
       <div className="container-page">
@@ -133,9 +128,7 @@ export function AiEdge() {
                     <Sparkles size={18} />
                     <span className="absolute -right-0.5 -top-0.5 flex h-3 w-3">
                       <span
-                        className={`absolute inline-flex h-full w-full rounded-full bg-lime opacity-75 ${
-                          reduce ? "" : "animate-ping"
-                        }`}
+                        className="absolute inline-flex h-full w-full rounded-full bg-lime opacity-75 motion-safe:animate-ping"
                       />
                       <span className="relative inline-flex h-3 w-3 rounded-full bg-lime ring-2 ring-surface" />
                     </span>
@@ -157,9 +150,7 @@ export function AiEdge() {
                 {Array.from({ length: 28 }).map((_, i) => (
                   <span
                     key={i}
-                    className={`w-1 rounded-full bg-brand/70 ${
-                      reduce ? "" : "animate-eq"
-                    }`}
+                    className="w-1 rounded-full bg-brand/70 animate-eq"
                     style={{
                       height: `${20 + ((i * 7) % 30)}%`,
                       animationDelay: `${(i % 9) * 0.09}s`,
@@ -173,13 +164,9 @@ export function AiEdge() {
                 Building lead file
               </p>
               <div className="mt-2 space-y-1.5">
-                {fileRows.map((r, i) => (
-                  <motion.div
+                {fileRows.map((r) => (
+                  <div
                     key={r.k}
-                    initial={reduce ? false : { opacity: 0, x: -10 }}
-                    whileInView={reduce ? undefined : { opacity: 1, x: 0 }}
-                    viewport={{ once: true, margin: "-40px" }}
-                    transition={{ duration: 0.4, delay: 0.3 + i * 0.18 }}
                     className="flex items-center justify-between gap-2 rounded-xl border border-border bg-surface px-4 py-2.5"
                   >
                     <span className="text-xs text-muted">{r.k}</span>
@@ -187,7 +174,7 @@ export function AiEdge() {
                       {r.v}
                       <Check size={14} className="text-brand" />
                     </span>
-                  </motion.div>
+                  </div>
                 ))}
               </div>
 

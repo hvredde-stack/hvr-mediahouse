@@ -1,6 +1,3 @@
-"use client";
-
-import { motion, useReducedMotion } from "framer-motion";
 import { ArrowUpRight, ArrowRight, PhoneCall, Sparkles, Star } from "lucide-react";
 import { site, stats } from "@/lib/site";
 
@@ -61,7 +58,6 @@ function ScatterField() {
 }
 
 export function Hero() {
-  const reduce = useReducedMotion();
   const [statA, statB] = stats;
 
   return (
@@ -83,40 +79,28 @@ export function Hero() {
       {/* Main copy block — vertically centered rather than pinned to the bottom */}
       <div className="container-page relative z-10 flex flex-1 flex-col justify-center">
         <div className="max-w-3xl">
-          <motion.span
-            initial={reduce ? false : { opacity: 0, y: 12 }}
-            animate={reduce ? undefined : { opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
+          <span
             className="mb-6 inline-flex items-center gap-2 rounded-full border border-border bg-white/70 px-4 py-1.5 text-xs font-semibold tracking-wide text-fg/70 backdrop-blur"
           >
             <span className="h-1.5 w-1.5 rounded-full bg-lime" />
             Short-form video &amp; social media · Toronto &amp; the GTA
-          </motion.span>
+          </span>
 
-          <motion.h1
-            initial={reduce ? false : { opacity: 0, y: 20 }}
-            animate={reduce ? undefined : { opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.08, ease: "easeOut" }}
+          <h1
             className="font-display text-5xl font-bold leading-[1.02] tracking-normal text-fg sm:text-6xl lg:text-7xl"
           >
             {site.tagline}
-          </motion.h1>
+          </h1>
 
           <div className="mt-7 flex gap-5 border-l-2 border-lime pl-5">
-            <motion.p
-              initial={reduce ? false : { opacity: 0, y: 10 }}
-              animate={reduce ? undefined : { opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: 0.18, ease: "easeOut" }}
+            <p
               className="max-w-xl text-base leading-relaxed text-muted sm:text-lg"
             >
               {site.description}
-            </motion.p>
+            </p>
           </div>
 
-          <motion.div
-            initial={reduce ? false : { opacity: 0, y: 10 }}
-            animate={reduce ? undefined : { opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.28, ease: "easeOut" }}
+          <div
             className="mt-9 flex flex-wrap items-center gap-3"
           >
             <a href="#contact" className="btn-pill btn-pill-solid shadow-lg">
@@ -127,12 +111,9 @@ export function Hero() {
               See how it works
               <ArrowRight size={15} />
             </a>
-          </motion.div>
+          </div>
 
-          <motion.div
-            initial={reduce ? false : { opacity: 0 }}
-            animate={reduce ? undefined : { opacity: 1 }}
-            transition={{ duration: 0.8, delay: 0.4 }}
+          <div
             className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-3 text-sm text-muted"
           >
             <span className="inline-flex items-center gap-1.5">
@@ -146,16 +127,13 @@ export function Hero() {
             <span>
               {statB?.value} {statB?.label.toLowerCase()}
             </span>
-          </motion.div>
+          </div>
         </div>
       </div>
 
       {/* Floating proof cards — bottom left, stacked above the footer edge */}
       <div className="relative z-20 mt-6 hidden flex-col gap-3 px-4 sm:px-8 lg:flex lg:w-[320px]">
-        <motion.div
-          initial={reduce ? false : { opacity: 0, y: 16 }}
-          animate={reduce ? undefined : { opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.2 }}
+        <div
           className="matte flex items-center justify-between gap-3 rounded-2xl p-3 pr-4 shadow-lg"
         >
           <div className="flex items-center gap-3">
@@ -173,12 +151,9 @@ export function Hero() {
           >
             BOOK
           </a>
-        </motion.div>
+        </div>
 
-        <motion.div
-          initial={reduce ? false : { opacity: 0, y: 16 }}
-          animate={reduce ? undefined : { opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.32 }}
+        <div
           className="matte flex items-center justify-between gap-3 rounded-2xl p-3 pr-4 shadow-lg"
         >
           <div className="flex items-center gap-3">
@@ -198,15 +173,12 @@ export function Hero() {
           >
             VIEW
           </a>
-        </motion.div>
+        </div>
       </div>
 
       {/* Floating bottom-right card — a rounded rectangle, not a pill, to read
           distinctly from the nav / button language elsewhere on the page. */}
-      <motion.div
-        initial={reduce ? false : { opacity: 0, y: 16 }}
-        animate={reduce ? undefined : { opacity: 1, y: 0 }}
-        transition={{ duration: 0.7, delay: 0.5 }}
+      <div
         className="absolute bottom-8 right-4 z-20 hidden items-center gap-1 rounded-2xl bg-[#111111] p-1.5 shadow-2xl sm:right-8 sm:flex"
       >
         <a
@@ -230,7 +202,7 @@ export function Hero() {
         <span className="ml-1 mr-1 grid h-8 w-8 shrink-0 place-items-center rounded-xl bg-white/10 text-[11px] font-bold text-white">
           HVR
         </span>
-      </motion.div>
+      </div>
     </section>
   );
 }
