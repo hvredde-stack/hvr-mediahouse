@@ -3,7 +3,7 @@ import { site } from "@/lib/site";
 
 // Branded 1200x630 share card shown when the site is linked on
 // X / LinkedIn / Facebook / iMessage / Slack, etc.
-export const alt = `${site.name} — Social Media Marketing in the GTA`;
+export const alt = `${site.name} | ${site.searchTitle}`;
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -57,7 +57,7 @@ export default function Image() {
               lineHeight: 1.25,
             }}
           >
-            {"We turn followers into customers — content, ads & strategy for GTA brands."}
+            {"We shoot, edit and post reels for businesses across the GTA."}
           </div>
         </div>
 

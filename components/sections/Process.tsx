@@ -10,10 +10,9 @@ export function Process() {
           eyebrow="How it works"
           title={
             <>
-              A simple path to <span className="italic text-brand">growth</span>
+              How we make <span className="italic text-brand">your reels</span>
             </>
           }
-          subtitle="We make working with an agency easy. Here's exactly what happens after you reach out."
         />
 
         <div className="relative mt-16 grid gap-8 md:grid-cols-4">

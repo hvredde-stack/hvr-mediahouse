@@ -27,14 +27,12 @@ export function About() {
         <Reveal>
           <p className="overline mb-4">Why HVR</p>
           <h2 className="font-display text-4xl font-bold tracking-tight sm:text-5xl">
-            One team for content, ads &amp; strategy — stop juggling vendors
+            A local team for filming and social media
           </h2>
           <p className="mt-5 text-lg text-muted">
-            We&apos;re a team of strategists, creators and ad specialists who pair
-            real human judgment with AI and data analytics at every step — turning
-            your social media into a growth channel that pays for itself.
-            Big-agency results, with the care and speed of a partner who actually
-            picks up the phone.
+            We work with businesses across industries. A restaurant can show
+            what goes into a signature dish, a salon can share a transformation,
+            and a service business can answer the questions customers ask most.
           </p>
 
           <ul className="mt-8 space-y-4">

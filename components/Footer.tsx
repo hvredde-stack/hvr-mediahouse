@@ -18,7 +18,7 @@ const footerLinks = [
   { href: "/#services", label: "Services" },
   { href: "/#work", label: "Work" },
   { href: "/#pricing", label: "Pricing" },
-  { href: "/realestate", label: "Real Estate" },
+  { href: "/realestate", label: "For Real Estate Agents" },
   { href: "/#testimonials", label: "Reviews" },
   { href: "/#contact", label: "Contact" },
 ];

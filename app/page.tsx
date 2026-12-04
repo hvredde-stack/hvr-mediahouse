@@ -21,12 +21,12 @@ export default function Home() {
         <Marquee />
         <Services />
         <About />
-        <AiEdge />
         <Portfolio />
         <Process />
         <LocalGTA />
         <Testimonials />
         <Pricing />
+        <AiEdge />
         <Contact />
       </main>
       <Footer />

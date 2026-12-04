@@ -37,7 +37,7 @@ export function Navbar() {
 
           <nav
             aria-label="Primary"
-            className="hidden items-center gap-1 rounded-full border border-border/70 bg-white/60 p-1 md:flex"
+            className="hidden items-center gap-1 rounded-full border border-border/70 bg-white/60 p-1 lg:flex"
           >
             {links.map((l) => (
               <a
@@ -50,7 +50,7 @@ export function Navbar() {
             ))}
           </nav>
 
-          <div className="hidden shrink-0 items-center gap-2 md:flex">
+          <div className="hidden shrink-0 items-center gap-2 lg:flex">
             <a
               href="/portal/login"
               className="rounded-full px-4 py-2.5 text-sm font-medium text-fg/70 transition-colors hover:text-fg"
@@ -65,7 +65,7 @@ export function Navbar() {
 
           {/* Mobile toggle */}
           <button
-            className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-fg transition-colors hover:bg-black/5 md:hidden"
+            className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-fg transition-colors hover:bg-black/5 lg:hidden"
             aria-label="Toggle menu"
             aria-expanded={open}
             onClick={() => setOpen((v) => !v)}
@@ -77,7 +77,7 @@ export function Navbar() {
 
       {/* Mobile menu */}
       {open && (
-        <div className="container-page md:hidden">
+        <div className="container-page lg:hidden">
           <div className="nav-pill mt-2 flex flex-col gap-1 rounded-[1.75rem] p-3 shadow-lg">
             {links.map((l) => (
               <a

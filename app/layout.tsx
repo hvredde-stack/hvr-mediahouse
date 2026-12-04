@@ -19,7 +19,7 @@ const playfair = Playfair_Display({
   display: "swap",
 });
 
-const TITLE = `${site.name} — Social Media Marketing in the GTA`;
+const TITLE = `${site.name} | ${site.searchTitle}`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -33,6 +33,9 @@ export const metadata: Metadata = {
     "social media marketing",
     "social media agency Toronto",
     "social media marketing GTA",
+    "reel production Toronto",
+    "reel filming and editing GTA",
+    "social media posting for businesses",
     "instagram marketing Toronto",
     "tiktok marketing",
     "facebook ads",

@@ -10,10 +10,11 @@ export const site = {
   name: "HVR Media House",
   shortName: "HVR",
   // The big line under the company name in the hero.
-  tagline: "We turn followers into customers.",
+  tagline: "Reels for your business.",
+  searchTitle: "Reel Production & Social Media Posting in the GTA",
   // One or two sentences describing what you do (used on the site + Google).
   description:
-    "HVR Media House is an AI-powered social media marketing agency in the Greater Toronto Area. We blend AI and data analytics with scroll-stopping content, smart paid ads and strategy to grow Toronto and GTA brands on Instagram, Facebook, TikTok and YouTube — turning attention into customers.",
+    "We shoot, edit and post reels for businesses of all kinds across Toronto and the GTA, from restaurants and salons to shops and professional services.",
 
   // Used for links and the contact section. EDIT THESE.
   email: "hvrmediahouse@gmail.com",
@@ -97,18 +98,18 @@ export const images = {
    Pick any icon name and the site will render it.            */
 export const services = [
   {
+    icon: "Clapperboard",
+    emoji: "🎬",
+    title: "Reel Production & Posting",
+    description:
+      "We plan the shoot, film at your business, edit your reels and publish the approved videos to Instagram, TikTok, Facebook or YouTube Shorts.",
+  },
+  {
     icon: "Megaphone",
     emoji: "📣",
     title: "Social Media Management",
     description:
-      "We run your Instagram, Facebook, TikTok and YouTube end-to-end — AI-assisted content calendars, daily posting, captions, hashtags and community management.",
-  },
-  {
-    icon: "Clapperboard",
-    emoji: "🎬",
-    title: "Content Creation",
-    description:
-      "Scroll-stopping short-form video, reels, photography and graphics — powered by AI ideation and editing to stop the thumb and build your brand.",
+      "We manage your content calendar and posting schedule, with captions, photography, graphics and community management as needed.",
   },
   {
     icon: "Target",
@@ -144,27 +145,27 @@ export const services = [
 export const process = [
   {
     step: "01",
-    title: "Discover",
+    title: "Plan",
     description:
-      "We learn your brand, goals and audience, then audit your current social presence.",
+      "We learn about your business and plan what to show in each reel.",
   },
   {
     step: "02",
-    title: "Strategy",
+    title: "Shoot",
     description:
-      "We build a content + ads plan tailored to your platforms and growth targets.",
+      "We film on location, capturing your team, products, services or space.",
   },
   {
     step: "03",
-    title: "Create & Launch",
+    title: "Edit",
     description:
-      "Our team produces the content and launches campaigns — you approve, we ship.",
+      "We cut the footage into short videos and send them to you for approval.",
   },
   {
     step: "04",
-    title: "Optimize & Grow",
+    title: "Post",
     description:
-      "We track results weekly, double down on what works and report monthly.",
+      "We write captions, publish to your agreed channels and use the results to plan the next shoot.",
   },
 ];
 
@@ -314,6 +315,7 @@ export const pricing = [
 
 /* ── Services list for the contact form dropdown ─────────────── */
 export const serviceOptions = [
+  "Reel Production & Posting",
   "Social Media Management",
   "Content Creation",
   "Paid Ads & Performance",

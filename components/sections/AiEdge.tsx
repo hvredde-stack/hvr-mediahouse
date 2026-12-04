@@ -41,10 +41,9 @@ const steps = [
 
 /* Rows that "fill in" on the live call card */
 const fileRows = [
-  { k: "Name", v: "Verified" },
-  { k: "Budget", v: "$850k–$1.1M" },
-  { k: "Timeline", v: "Next 60 days" },
-  { k: "Intent", v: "High — ready to tour" },
+  { k: "Request", v: "Service quote" },
+  { k: "Timeline", v: "Next month" },
+  { k: "Next step", v: "Schedule a callback" },
 ];
 
 const chips = [
@@ -70,7 +69,7 @@ export function AiEdge() {
           subtitle="Behind every post is analytics, not guesswork. And we're building something bigger: the moment a lead fills out your ad, our AI calls them, has a real conversation, and hands you a ready-made file — before you ever pick up the phone."
         />
 
-        <div className="mt-14 grid gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:gap-14">
+        <div className="mt-14 grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:items-center lg:gap-14">
           {/* ── The flow ─────────────────────────────────────── */}
           <div>
             <div className="grid gap-4 sm:grid-cols-2">
@@ -149,7 +148,7 @@ export function AiEdge() {
                   </div>
                 </div>
                 <span className="inline-flex items-center gap-1.5 rounded-full bg-brand-soft px-3 py-1 text-[0.7rem] font-semibold text-brand-strong">
-                  <PhoneCall size={12} /> Live
+                  <PhoneCall size={12} /> Example
                 </span>
               </div>
 
@@ -181,10 +180,10 @@ export function AiEdge() {
                     whileInView={reduce ? undefined : { opacity: 1, x: 0 }}
                     viewport={{ once: true, margin: "-40px" }}
                     transition={{ duration: 0.4, delay: 0.3 + i * 0.18 }}
-                    className="flex items-center justify-between rounded-xl border border-border bg-surface px-4 py-2.5"
+                    className="flex items-center justify-between gap-2 rounded-xl border border-border bg-surface px-4 py-2.5"
                   >
                     <span className="text-xs text-muted">{r.k}</span>
-                    <span className="inline-flex items-center gap-1.5 text-sm font-semibold text-fg">
+                    <span className="inline-flex items-center gap-1.5 text-right text-sm font-semibold text-fg">
                       {r.v}
                       <Check size={14} className="text-brand" />
                     </span>

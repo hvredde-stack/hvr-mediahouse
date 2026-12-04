@@ -90,18 +90,16 @@ export function Hero() {
             className="mb-6 inline-flex items-center gap-2 rounded-full border border-border bg-white/70 px-4 py-1.5 text-xs font-semibold tracking-wide text-fg/70 backdrop-blur"
           >
             <span className="h-1.5 w-1.5 rounded-full bg-lime" />
-            AI-powered growth studio · Toronto &amp; the GTA
+            Short-form video &amp; social media · Toronto &amp; the GTA
           </motion.span>
 
           <motion.h1
             initial={reduce ? false : { opacity: 0, y: 20 }}
             animate={reduce ? undefined : { opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.08, ease: "easeOut" }}
-            className="font-display text-5xl font-bold leading-[1.02] tracking-tight text-fg sm:text-6xl lg:text-7xl"
+            className="font-display text-5xl font-bold leading-[1.02] tracking-normal text-fg sm:text-6xl lg:text-7xl"
           >
-            We turn followers
-            <br />
-            into customers.
+            {site.tagline}
           </motion.h1>
 
           <div className="mt-7 flex gap-5 border-l-2 border-lime pl-5">
@@ -111,7 +109,7 @@ export function Hero() {
               transition={{ duration: 0.8, delay: 0.18, ease: "easeOut" }}
               className="max-w-xl text-base leading-relaxed text-muted sm:text-lg"
             >
-              {site.description.split(" — ")[0]}.
+              {site.description}
             </motion.p>
           </div>
 
@@ -122,7 +120,7 @@ export function Hero() {
             className="mt-9 flex flex-wrap items-center gap-3"
           >
             <a href="#contact" className="btn-pill btn-pill-solid shadow-lg">
-              Book a call
+              Plan a shoot
               <ArrowUpRight size={16} />
             </a>
             <a href="#process" className="btn-pill btn-pill-ghost">

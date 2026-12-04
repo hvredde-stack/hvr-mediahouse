@@ -14,14 +14,14 @@ export function Services() {
       <div className="container-page">
         <SectionHeading
           center={false}
-          eyebrow="What we do · AI-powered"
+          eyebrow="What we do"
           title={
             <>
-              One team for your entire{" "}
-              <span className="italic text-brand">social presence</span>
+              From filming to your{" "}
+              <span className="italic text-brand">social feed</span>
             </>
           }
-          subtitle="From strategy to the final report — content, ads and growth, handled end-to-end and supercharged with AI and data analytics."
+          subtitle="Show people what your business does through short, on-location videos."
         />
 
         {/* Asymmetric composition: flagship + two secondary */}
@@ -38,7 +38,7 @@ export function Services() {
                   {flagship.description}
                 </p>
                 <div className="mt-7 flex flex-wrap gap-2">
-                  {["Content calendar", "Daily posting", "Community management", "Monthly reporting"].map(
+                  {["On-location filming", "Video editing", "Captions", "Publishing"].map(
                     (t) => (
                       <span
                         key={t}
@@ -53,7 +53,7 @@ export function Services() {
                   href="#contact"
                   className="mt-7 inline-flex w-fit items-center gap-1.5 text-sm font-semibold text-brand"
                 >
-                  Start with this <ArrowUpRight size={16} />
+                  Plan a shoot <ArrowUpRight size={16} />
                 </a>
               </div>
               <div className="relative min-h-[15rem] overflow-hidden rounded-2xl">
